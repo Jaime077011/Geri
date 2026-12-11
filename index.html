@@ -343,6 +343,120 @@ header.mo .mn i:first-child{transform:translateY(4.5px) rotate(45deg)}header.mo 
 @media(max-width:1180px){nav.top a{padding:10px 10px;font-size:15.5px}nav.top a:after{left:10px;right:10px}.tel small{display:none}}
 @media(max-width:1080px){.mn{display:flex}.hr{margin-left:auto}.ua{display:none}}
 @media(max-width:720px){.hd{height:68px}header.s .hd{height:60px}.logo img{height:42px}header.s .logo img{height:38px}.ut{font-size:13.5px}.ut .wrap{gap:14px}.ur{gap:16px}.ut .mv{display:none}.mnu{padding-top:214px}}
+
+/* v4 sections */
+.btn.w{background:#fff;color:var(--ink);border-color:#fff}.btn.w:hover{background:var(--hi);border-color:var(--hi);color:var(--ink)}
+.mo .xr{opacity:0;transform:translateY(34px) scale(.97);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.mo .xr.in{opacity:1;transform:none}
+/* hero */
+.xh{padding:56px 0 90px;overflow:hidden}
+.xhg{display:grid;grid-template-columns:1.08fr 1fr;gap:60px;align-items:center}
+.xh h1{font-size:clamp(44px,6.2vw,98px);font-weight:800;letter-spacing:-.05em;line-height:.92;text-wrap:balance}
+.xst{position:relative;aspect-ratio:1/1.02;width:100%;max-width:620px;justify-self:end}
+.xa1{position:absolute;left:19%;right:0;top:0;bottom:0;background:var(--ink);border-radius:999px 999px 28px 28px}
+.xa2{position:absolute;left:0;top:13%;width:36%;aspect-ratio:1;border-radius:50%;background:var(--hi);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--ink);z-index:3;padding:0 8%}
+.xa2 b{font-family:var(--d);font-weight:800;font-size:clamp(44px,6.2vw,92px);letter-spacing:-.06em;line-height:.85}
+.xa2 span{font-size:clamp(11px,1.05vw,15px);font-weight:600;line-height:1.2;margin-top:6px}
+.xa3{position:absolute;left:5%;bottom:3%;width:23%;aspect-ratio:1;border-radius:50%;border:3px solid var(--cy)}
+.xp{position:absolute;display:block;z-index:2;text-align:center}
+.xp img{display:block;width:100%;aspect-ratio:4/5.3;object-fit:cover;object-position:50% 8%;border-radius:999px 999px 14px 14px;border:6px solid #fff;background:var(--tint);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.xp b{display:block;color:#fff;font-family:var(--d);font-weight:700;font-size:clamp(13px,1.25vw,18px);letter-spacing:-.02em;margin-top:10px;line-height:1.1}
+.xp:hover img{transform:translateY(-8px)}
+.xp0{left:27%;width:34%;bottom:6%}
+.xp1{left:64%;width:30%;bottom:19%}
+body:not(.ready) .xst>*{opacity:0}
+.mo .ready .xst>*{animation:xpop .9s cubic-bezier(.2,.8,.2,1) both}
+.mo .ready .xst .xa2{animation-delay:.35s}.mo .ready .xst .xa3{animation-delay:.5s}.mo .ready .xst .xp0{animation-delay:.15s}.mo .ready .xst .xp1{animation-delay:.25s}
+@keyframes xpop{from{opacity:0;transform:translateY(40px) scale(.9)}to{opacity:1;transform:none}}
+/* moving band */
+.xmq{background:var(--hi);overflow:hidden;padding:22px 0;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.xmt{display:flex;align-items:center;width:max-content;animation:xmq 60s linear infinite}
+.xmt span{font-family:var(--d);font-weight:800;font-size:clamp(30px,4.2vw,60px);letter-spacing:-.045em;color:var(--ink);white-space:nowrap;line-height:1}
+.xmt img{height:clamp(26px,3.4vw,46px);margin:0 clamp(22px,3vw,44px)}
+@keyframes xmq{to{transform:translateX(-50%)}}
+/* promise band */
+.xpb{background:var(--ink);color:#fff;padding:110px 0;position:relative;overflow:hidden}
+.xpb:before{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;border:3px solid rgba(30,180,236,.35)}
+.xpg{display:grid;grid-template-columns:1.25fr 1fr;gap:70px;align-items:center;position:relative}
+.xpb .say{font-size:clamp(36px,4.9vw,76px)}
+.xbb{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.xbb small{font-size:15px;color:#9FB4D4;margin-bottom:4px}
+.xbb span,.xbb a{font-family:var(--d);font-weight:800;letter-spacing:-.04em;line-height:1;padding:26px 34px;font-size:clamp(26px,3vw,44px)}
+.xbb .b1{background:var(--hi);color:var(--ink);border-radius:36px 36px 36px 8px;rotate:-3deg}
+.xbb .b2{background:#fff;color:var(--ink);border-radius:36px 36px 8px 36px;align-self:flex-end;rotate:2deg}
+.xbb .b3{border:3px solid var(--cy);color:#fff;border-radius:36px 36px 36px 8px;font-size:clamp(18px,1.6vw,24px);font-weight:700;padding:20px 28px;letter-spacing:-.02em;rotate:-1deg;transition:background .15s,color .15s}
+.xbb .b3:hover{background:var(--cy);color:var(--ink2)}
+/* doctors */
+.xdg{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.xd{position:relative;overflow:hidden;border-radius:28px;padding:44px 44px 48px;min-height:560px}
+.xd0{background:var(--ink);color:#fff}.xd1{background:var(--hi);color:var(--ink)}
+.xdt{position:relative;z-index:2;max-width:57%}
+.xd .role{font-size:17px;font-weight:500;opacity:.8;margin-bottom:12px}
+.xd h3{font-size:clamp(40px,4.6vw,70px);font-weight:800;letter-spacing:-.05em;line-height:.92;margin-bottom:30px}
+.xd0 h3{color:#fff}
+.xd dl{margin-bottom:28px}
+.xd dl div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.22);font-size:16.5px}
+.xd1 dl div{border-color:rgba(11,58,122,.25)}
+.xd dt{opacity:.8}.xd dd{font-family:var(--d);font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.xd>img{position:absolute;right:34px;bottom:0;width:36%;max-width:250px;aspect-ratio:4/5.4;object-fit:cover;object-position:50% 8%;border-radius:999px 999px 0 0;z-index:1;border:6px solid #fff;border-bottom:0}
+.xdc{position:absolute;right:-90px;bottom:-130px;width:430px;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.09)}
+.xd1 .xdc{background:rgba(255,255,255,.35)}
+/* services */
+.xsg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.xsl{border-top:3px solid var(--ink)}
+.xsr{display:block;width:100%;text-align:left;padding:19px 0 19px 0;border-bottom:1px solid var(--rule);position:relative;transition:padding .28s cubic-bezier(.2,.7,.2,1)}
+.xsr:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:7px;background:var(--hi);border-radius:4px;transform:scaleY(0);transition:transform .28s cubic-bezier(.2,.7,.2,1)}
+.xsr span{font-family:var(--d);font-weight:700;font-size:clamp(24px,2.5vw,36px);letter-spacing:-.04em;color:#7F93B3;line-height:1.05;transition:color .2s}
+.xsr em{display:none;font-style:normal;color:var(--mu);font-size:15.5px;margin-top:6px}
+.xsr.on{padding-left:26px}.xsr.on:before{transform:none}.xsr.on span{color:var(--ink)}
+.xsp{position:sticky;top:104px;background:var(--ink);color:#fff;border-radius:28px;padding:40px;min-height:540px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;overflow:hidden}
+.xsi{width:210px;height:210px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;margin-bottom:30px}
+.xsi svg{width:150px;height:150px;fill:none;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.xsi .w{stroke:#fff}.xsi .t{stroke:var(--hi)}.xsi .tf{fill:var(--hi);stroke:none}
+.xsp h3{color:#fff;font-size:clamp(30px,3.2vw,46px);font-weight:800;letter-spacing:-.045em;margin-bottom:14px}
+.xsp p{color:#C5D4EA;font-size:18px;max-width:460px}
+.xsf{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid rgba(255,255,255,.22);padding-top:22px}
+.xsf span{font-family:var(--d);font-weight:700;font-size:20px}
+.xsp.sw .xsw{animation:xsw .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes xsw{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+/* first visit */
+.xv{background:var(--hi2);padding:100px 0 104px}
+.xv .sh2{margin-bottom:54px}
+.xvg{display:grid;grid-template-columns:repeat(3,1fr);gap:44px}
+.xvg>div{border-top:3px solid var(--ink);padding-top:8px}
+.xvg b{display:block;font-family:var(--d);font-weight:800;font-size:clamp(110px,13vw,190px);line-height:.95;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:3px var(--ink)}
+.xvg>div:first-child b{color:var(--ink)}
+.xvg h3{font-size:clamp(24px,2.3vw,32px);font-weight:800;margin:6px 0 10px}
+.xvg p{font-size:17.5px;color:var(--tx);max-width:340px}
+/* about */
+.xag{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.xat h2{font-size:clamp(32px,3.9vw,58px);font-weight:800;text-wrap:balance;margin-bottom:24px}
+.xat p{font-size:18.5px;margin-bottom:16px;max-width:540px}
+.xtg{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.xtg span{font-family:var(--d);font-weight:700;font-size:18px;letter-spacing:-.02em;padding:13px 22px;border-radius:999px;border:2px solid var(--ink);color:var(--ink)}
+.xtg .g0{background:var(--ink);color:#fff}.xtg .g1{background:var(--hi);border-color:var(--hi)}.xtg .g3{background:var(--hi2);border-color:var(--hi2)}
+.xco{position:relative;aspect-ratio:1/1.02;width:100%;max-width:620px;justify-self:end}
+.xco img{position:absolute;object-fit:cover}
+.xco .c1{left:0;top:0;width:56%;aspect-ratio:4/5.2;border-radius:999px 999px 20px 20px}
+.xco .c2{right:0;top:7%;width:39%;aspect-ratio:1;border-radius:50%}
+.xco .c3{right:5%;bottom:0;width:47%;aspect-ratio:1;border-radius:24px;border:8px solid #fff}
+.xco .c4{position:absolute;left:7%;bottom:3%;width:36%;aspect-ratio:1;border-radius:28px 28px 28px 8px;background:var(--hi);color:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:0 9%;rotate:-4deg}
+.xco .c4 b{font-family:var(--d);font-weight:800;font-size:clamp(34px,4vw,60px);letter-spacing:-.05em;line-height:.9}
+.xco .c4 span{font-size:clamp(12px,1.05vw,15px);font-weight:600;line-height:1.25;margin-top:8px}
+/* urgent */
+.urg{position:relative;overflow:hidden;padding:84px 0}
+.urg .wrap{position:relative;z-index:1}
+.xu1,.xu2{position:absolute;border-radius:50%;pointer-events:none}
+.xu1{width:380px;height:380px;right:-110px;top:-150px;background:rgba(255,255,255,.3)}
+.xu2{width:190px;height:190px;left:38%;bottom:-120px;border:3px solid var(--ink);opacity:.35}
+/* contact */
+.xcr{display:flex;flex-direction:column;gap:40px}
+.xmap{position:relative;height:300px;border-radius:28px;overflow:hidden;background:var(--tint);border:2px solid var(--ink)}
+.xmap iframe{width:100%;height:100%;border:0;display:block;pointer-events:none}
+.xmap .btn{position:absolute;left:16px;bottom:16px}
+@media(max-width:1080px){.xhg,.xpg,.xag{grid-template-columns:1fr;gap:44px}.xst,.xco{justify-self:start;max-width:560px}.xdg{grid-template-columns:1fr}.xd{min-height:0}.xsg{gap:30px}.xbb{max-width:520px}}
+@media(max-width:900px){.xsg{grid-template-columns:1fr}.xsp{display:none}.xsr,.xsr.on{padding:16px 0}.xsr:before{display:none}.xsr span{color:var(--ink)}.xsr em{display:block}.xvg{grid-template-columns:1fr;gap:26px}.xvg b{font-size:96px}}
+@media(max-width:720px){.xh{padding:34px 0 56px}.xpb{padding:64px 0}.xbb span,.xbb a{padding:20px 24px}.xd{padding:30px 24px 0;border-radius:22px}.xdt{max-width:none}.xd h3{margin-bottom:20px}.xd>img{position:relative;right:auto;display:block;margin:30px auto 0;width:200px}.xdc{right:-140px;bottom:-200px}.xv{padding:60px 0}.xv .sh2{margin-bottom:30px}.urg{padding:56px 0}.xmap{height:240px;border-radius:22px}.xa3{display:none}}
 </style>
 </head>
 <body>
@@ -370,7 +484,7 @@ header.mo .mn i:first-child{transform:translateY(4.5px) rotate(45deg)}header.mo 
 /* ---------- texts ---------- */
 const T={
 demo:['„Geri Dantys“ svetainės koncepcija, sukurta „Oaklines“. Laisvi laikai yra pavyzdiniai. Registracijos niekur nesiunčiamos.','Website concept for Geri Dantys by Oaklines. Free times are samples. Bookings are not sent anywhere.'],
-h1:['Odontologijos klinika arčiau namų.','A dental clinic close to home.'],telL:['Skambinkite','Call us'],heroP:['Maža šeimos klinika Šilainiuose, Kaune. Čia Jus pasitiks du gydytojai, kurie gydo švelniai ir viską aiškiai paaiškina.','A small family clinic in Šilainiai, Kaunas. Two dentists will meet you here. They treat gently and explain everything clearly.'],stH:['Gydome švelniai ir viską aiškiai paaiškiname.','We treat gently and explain everything clearly.'],stP:['Taip apie mus dažniausiai atsiliepia pacientai. Prieš pradėdami gydymą, papasakojame, ką ir kodėl darysime.','This is what patients say about us most often. Before we start, we tell you what we will do and why.'],stL:['Skaityti atsiliepimus „Google“','Read the reviews on Google'],tmH:['Susipažinkite su gydytojais','Meet the dentists'],tmP:['Ilgametė patirtis dantų gydymo srityje leido ne tik pakelti paslaugų kokybę, bet ir suburti puikų kolektyvą.','Many years in dentistry let us raise the quality of care and build a great team.'],svH3:['Ką mes gydome','What we treat'],svP3:['Nuo pirmos konsultacijos iki protezavimo. Jei nežinote, ko Jums reikia, pradėkite nuo konsultacijos.','From a first consultation to prosthetics. If you are not sure what you need, start with a consultation.'],frH:['Laisvi laikai','Free times'],frP:['Žali langeliai laisvi. Paspauskite vieną ir užsiregistruokite, arba tiesiog paskambinkite.','Green boxes are free. Click one to book, or just call us.'],about0:['apie','about'],lead2:['Žemiau matote dienos grafiką. Geltoni langeliai laisvi. Paspauskite vieną ir užsiregistruokite.','Below is the day plan. Yellow boxes are free. Click one to book.'],bH:['Laisvi laikai','Free times'],noneT:['Šią dieną laisvų laikų nebėra','No free times left on this day'],nowW:['Dabar','Now'],waitAb:['laukimas apie','the wait is about'],lgF:['Laisva. Spauskite ir registruokitės','Free. Click to book'],lgT:['Užimta','Taken'],lgL:['Pietų pertrauka','Lunch break'],say1:['Dabar laukiama apie','Right now the wait is about'],sayC:['Šiuo metu nedirbame.','We are closed right now.'],sayQ:['Eilėje','In the queue'],sayF:['Šiandien dar laisvų laikų','Free times left today'],hcap:['Kiek paprastai laukiama kiekvieną darbo dienos valandą.','How long the wait usually is at each hour of a working day.'],svH2:['Paslaugos ir kainos','Services and prices'],svN:['Kainos pavyzdinės. Tikslią kainą gydytojas pasako po apžiūros.','Prices are samples. The doctor tells you the exact price after a check-up.'],reg:['Registruotis','Book'],docH:['Gydytojai','Doctors'],expS:['metų patirtis','years of experience'],longer:['Šiai paslaugai reikia daugiau laiko. Pasirinkite kitą laiką.','This service needs more time. Please pick another time.'],n1:['Laukimo laikas','Waiting time'],n2:['Paslaugos','Services'],n3:['Gydytojai','Doctors'],n4:['Apie mus','About'],n5:['Kontaktai','Contact'],
+h1:['Odontologijos klinika arčiau namų.','A dental clinic close to home.'],telL:['Skambinkite','Call us'],yrs29:['metai patirties kartu','years of experience together'],m1:['Švelniai','Gently'],m2:['Aiškiai','Clearly'],m3:['Arčiau namų','Close to home'],m5:['Šilainiai, Kaunas','Šilainiai, Kaunas'],pbL:['Ką dažniausiai mini pacientai','What patients mention most'],pb1:['Švelnus gydymas','Gentle treatment'],pb2:['Aiškūs paaiškinimai','Clear explanations'],abt:['apie','about'],vH:['Pirmas vizitas, žingsnis po žingsnio','Your first visit, step by step'],v1:['Užsiregistruojate','You book'],v1p:['Internetu arba telefonu. Pasirenkate gydytoją ir Jums patogų laiką.','Online or by phone. You pick the dentist and a time that suits you.'],v2:['Apžiūra ir pokalbis','A check-up and a talk'],v2p:['Gydytojas apžiūri dantis ir paprastai paaiškina, ką mato.','The dentist checks your teeth and tells you in plain words what they see.'],v3:['Sprendžiate Jūs','You decide'],v3p:['Gaunate gydymo planą. Ką daryti toliau, nusprendžiate patys.','You get a treatment plan. What happens next is your call.'],wkd:['Dirbame pirmadienį–penktadienį','Open Monday to Friday'],mapO:['Atidaryti žemėlapį','Open the map'],heroP:['Maža šeimos klinika Šilainiuose, Kaune. Čia Jus pasitiks du gydytojai, kurie gydo švelniai ir viską aiškiai paaiškina.','A small family clinic in Šilainiai, Kaunas. Two dentists will meet you here. They treat gently and explain everything clearly.'],stH:['Gydome švelniai ir viską aiškiai paaiškiname.','We treat gently and explain everything clearly.'],stP:['Taip apie mus dažniausiai atsiliepia pacientai. Prieš pradėdami gydymą, papasakojame, ką ir kodėl darysime.','This is what patients say about us most often. Before we start, we tell you what we will do and why.'],stL:['Skaityti atsiliepimus „Google“','Read the reviews on Google'],tmH:['Susipažinkite su gydytojais','Meet the dentists'],tmP:['Ilgametė patirtis dantų gydymo srityje leido ne tik pakelti paslaugų kokybę, bet ir suburti puikų kolektyvą.','Many years in dentistry let us raise the quality of care and build a great team.'],svH3:['Ką mes gydome','What we treat'],svP3:['Nuo pirmos konsultacijos iki protezavimo. Jei nežinote, ko Jums reikia, pradėkite nuo konsultacijos.','From a first consultation to prosthetics. If you are not sure what you need, start with a consultation.'],frH:['Laisvi laikai','Free times'],frP:['Žali langeliai laisvi. Paspauskite vieną ir užsiregistruokite, arba tiesiog paskambinkite.','Green boxes are free. Click one to book, or just call us.'],about0:['apie','about'],lead2:['Žemiau matote dienos grafiką. Geltoni langeliai laisvi. Paspauskite vieną ir užsiregistruokite.','Below is the day plan. Yellow boxes are free. Click one to book.'],bH:['Laisvi laikai','Free times'],noneT:['Šią dieną laisvų laikų nebėra','No free times left on this day'],nowW:['Dabar','Now'],waitAb:['laukimas apie','the wait is about'],lgF:['Laisva. Spauskite ir registruokitės','Free. Click to book'],lgT:['Užimta','Taken'],lgL:['Pietų pertrauka','Lunch break'],say1:['Dabar laukiama apie','Right now the wait is about'],sayC:['Šiuo metu nedirbame.','We are closed right now.'],sayQ:['Eilėje','In the queue'],sayF:['Šiandien dar laisvų laikų','Free times left today'],hcap:['Kiek paprastai laukiama kiekvieną darbo dienos valandą.','How long the wait usually is at each hour of a working day.'],svH2:['Paslaugos ir kainos','Services and prices'],svN:['Kainos pavyzdinės. Tikslią kainą gydytojas pasako po apžiūros.','Prices are samples. The doctor tells you the exact price after a check-up.'],reg:['Registruotis','Book'],docH:['Gydytojai','Doctors'],expS:['metų patirtis','years of experience'],longer:['Šiai paslaugai reikia daugiau laiko. Pasirinkite kitą laiką.','This service needs more time. Please pick another time.'],n1:['Laukimo laikas','Waiting time'],n2:['Paslaugos','Services'],n3:['Gydytojai','Doctors'],n4:['Apie mus','About'],n5:['Kontaktai','Contact'],
 book:['Registruotis vizitui','Book a visit'],bookS:['Registruotis','Book now'],my:['Mano vizitai','My visits'],
 open:['Dabar dirbame','Open now'],closed:['Šiuo metu nedirbame','Closed now'],until:['iki','until'],opens:['Atsidarome','We open'],
 h1a:['Geriausias pasirinkimas Jūsų','The best choice for your'],h1b:['naujai šypsenai','new smile'],
@@ -489,35 +603,58 @@ function board(){const el=$('#board');if(!el)return;const n=now(),days=boardDays
  <div class="bsc"><div class="bg"><div class="scale"><div></div><div>${[8,9,10,11,12,13,14,15,16,17,18,19,20].map(h=>`<span style="left:${(h-8)/12*100}%">${h}</span>`).join('')}</div></div>${rows}${pos!=null?`<span class="nowl" data-t="${p2(n.getHours())}:${p2(n.getMinutes())}" style="left:calc(var(--dc) + (100% - var(--dc)) * ${(pos/100).toFixed(4)})"></span>`:''}</div></div>
  <div class="leg"><span><i class="f"></i>${t('lgF')}</span><span><i class="t"></i>${t('lgT')}</span><span><i class="l"></i>${t('lgL')}</span></div>`;
  firstBoard=false}
+const TOOTH='<path class="w" d="M100 40C80 28 52 32 46 60c-6 28 8 52 12 80 3 20 8 36 18 36 12 0 10-36 24-36s12 36 24 36c10 0 15-16 18-36 4-28 18-52 12-80-6-28-34-32-54-20z"/>';
+const STAR=(x,y,r)=>`<path class="tf" d="M${x} ${y-r}q${r*.18} ${r*.82} ${r} ${r}q-${r*.82} ${r*.18}-${r} ${r}q-${r*.18}-${r*.82}-${r}-${r}q${r*.82}-${r*.18} ${r}-${r}z"/>`;
+const ART={kar:TOOTH+'<circle class="tf" cx="120" cy="80" r="11"/><circle class="t" cx="120" cy="80" r="24"/>',
+end:TOOTH+'<path class="t" d="M84 78c-2 30-8 56-9 86M116 78c2 30 8 56 9 86"/><circle class="tf" cx="100" cy="72" r="7"/>',
+bal:TOOTH+STAR(160,44,17)+STAR(36,112,11)+STAR(150,128,8),
+chi:TOOTH+'<circle class="t" cx="152" cy="50" r="26"/><path class="t" d="M152 37v26M139 50h26"/>',
+pie:'<g transform="translate(-14 30) scale(.78)">'+TOOTH+'</g><g transform="translate(96 70) scale(.52)">'+TOOTH.replace('class="w"','class="t"')+'</g>'+STAR(150,52,12),
+per:TOOTH+'<path class="t" d="M14 122q21-22 43 0t43 0 43 0 43 0"/>',
+pro:'<g transform="translate(0 14)">'+TOOTH+'</g><path class="t" d="M52 46c4-22 28-28 48-16 20-12 44-6 48 16" stroke-dasharray="1 13"/><path class="t" d="M100 2v14M92 9l8 8 8-8"/>',
+kon:'<g transform="translate(-22 14) scale(.9)">'+TOOTH+'</g><path class="t" d="M118 24h50a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10h-22l-14 13v-13h-14a10 10 0 0 1-10-10V34a10 10 0 0 1 10-10z"/><path class="t" d="M126 42h34M126 55h22"/>'};
+let curSv='kon';
+function svPanel(id,quiet){curSv=id;const s=sv(id),L=lang==='lt'?0:1,el=$('#xsp');if(!el)return;document.querySelectorAll('.xsr').forEach(b=>b.classList.toggle('on',b.dataset.sv===id));
+ el.innerHTML=`<div class="xsw"><div class="xsi"><svg viewBox="0 0 200 200" aria-hidden="true">${ART[id]}</svg></div><h3>${s.n[L]}</h3><p>${s.d[L]}</p></div><div class="xsf"><span>${t('abt')} ${s.m} ${t('min')}</span><button class="btn w" data-act="book" data-sv="${id}">${t('reg')}</button></div>`;
+ if(!quiet){el.classList.remove('sw');void el.offsetWidth;el.classList.add('sw')}}
+document.addEventListener('mouseover',e=>{const b=e.target.closest('.xsr');if(b&&b.dataset.sv!==curSv&&matchMedia('(min-width:901px)').matches)svPanel(b.dataset.sv)});
+const xio=matchMedia('(prefers-reduced-motion: reduce)').matches?null:new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){xio.unobserve(x.target);x.target.classList.add('in')}}),{rootMargin:'0px 0px -10% 0px',threshold:.1});
+if(xio)document.documentElement.classList.add('mo');
+function xreveal(){if(!xio)return;document.querySelectorAll('.xr').forEach((el,i)=>{el.style.transitionDelay=([...el.parentElement.children].filter(c=>c.classList.contains('xr')).indexOf(el)*.09)+'s';xio.observe(el)})}
 function render(){
  document.documentElement.lang=lang;$('#lgb').innerHTML=lang==='lt'?'<b>LT</b><span>EN</span>':'<span>LT</span><b>EN</b>';$('#telL').textContent=t('telL');$('#uadr').textContent='Baltų pr. 75, Šilainiai, Kaunas';$('#madr').textContent='Baltų pr. 75, Šilainiai, Kaunas. '+t('hrs');
  $('#demo').textContent=t('demo');$('#hb').textContent=t('bookS');$('#mb').textContent=t('book');$('#mvl').textContent=t('my');
  $('#nav').innerHTML=[['doctors','n3'],['services','n2'],['times','frH'],['about','n4'],['contact','n5']].map(a=>`<a href="#${a[0]}" data-sec="${a[0]}">${t(a[1])}</a>`).join('');$('#mnav').innerHTML=$('#nav').innerHTML+`<button data-act="visits">${t('my')}</button>`;
  const days=lang==='lt'?['Pirmadienis','Antradienis','Trečiadienis','Ketvirtadienis','Penktadienis','Šeštadienis','Sekmadienis']:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],td=(now().getDay()+6)%7,L=lang==='lt'?0:1;
  $('#app').innerHTML=`<span id="top0"></span>
-<div class="hero"><div class="wrap hg"><div><h1>${t('h1')}</h1><p class="hp">${t('heroP')}</p><div class="acts"><button class="btn" data-act="book">${t('book')}</button><a class="tl" href="tel:+37065783455">(8-657) 83455</a></div><p class="hmeta">Baltų pr. 75, Kaunas. ${t('hrs')}.</p></div>
-<div class="duo">${DOC.map((d,i)=>`<a class="pt p${i}" href="#doctors"><img src="${i?d.img:'img/g2.jpg'}" alt="${d.n}"><b>${d.n}</b><small>${t(d.r)}, ${d.y} ${t('expS')}</small></a>`).join('')}</div></div></div>
+<div class="xh"><div class="wrap xhg"><div class="xht"><h1>${t('h1')}</h1><p class="hp">${t('heroP')}</p><div class="acts"><button class="btn" data-act="book">${t('book')}</button><a class="tl" href="tel:+37065783455">(8-657) 83455</a></div><p class="hmeta">Baltų pr. 75, Kaunas. ${t('hrs')}.</p></div>
+<div class="xst"><i class="xa1"></i><i class="xa3"></i><div class="xa2"><b>29</b><span>${t('yrs29')}</span></div>${DOC.map((d,i)=>`<a class="xp xp${i}" href="#doctors"><img src="${d.big}" alt="${d.n}"><b>${d.n}</b></a>`).join('')}</div></div></div>
 
-<section class="band"><div class="wrap"><p class="say">${t('stH')}</p><p class="say2">${t('stP')}</p><a class="rl" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Geri+Dantys+Balt%C5%B3+pr.+75+Kaunas">${t('stL')}</a></div></section>
+<div class="xmq" aria-hidden="true"><div class="xmt">${[0,1,2,3].map(()=>['m1','m2','m3','t4','m5'].map(k=>`<span>${t(k)}</span><img src="img/tooth.png" alt="">`).join('')).join('')}</div></div>
+
+<section class="xpb"><div class="wrap xpg"><div><p class="say">${t('stH')}</p><p class="say2">${t('stP')}</p></div>
+<div class="xbb"><small>${t('pbL')}</small><span class="b1 xr">${t('pb1')}</span><span class="b2 xr">${t('pb2')}</span><a class="b3 xr" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Geri+Dantys+Balt%C5%B3+pr.+75+Kaunas">${t('stL')}</a></div></div></section>
 
 <section class="sec" id="doctors"><div class="wrap"><h2>${t('tmH')}</h2><p class="lead2">${t('tmP')}</p>
-<div class="team">${DOC.map((d,i)=>`<div class="tmr"><img src="${i?d.img:'img/g2.jpg'}" alt="${d.n}"><div><h3>${d.n}</h3><div class="role">${t(d.r)}</div><dl><div><dt>${t('exp')}</dt><dd>${d.y} ${t('years')}</dd></div><div><dt>${t('lic')}</dt><dd>${d.l}</dd></div><div><dt>${t('nextF')}</dt><dd id="nf-${d.id}"></dd></div></dl><button class="btn sm" data-act="book" data-doc="${d.id}">${t('bookWith')}</button></div></div>`).join('')}</div></div></section>
+<div class="xdg">${DOC.map((d,i)=>`<article class="xd xd${i} xr"><div class="xdt"><div class="role">${t(d.r)}</div><h3>${d.n.replace(' ','<br>')}</h3><dl><div><dt>${t('exp')}</dt><dd>${d.y} ${t('years')}</dd></div><div><dt>${t('lic')}</dt><dd>${d.l}</dd></div><div><dt>${t('nextF')}</dt><dd id="nf-${d.id}"></dd></div></dl><button class="btn sm${i?'':' w'}" data-act="book" data-doc="${d.id}">${t('bookWith')}</button></div><i class="xdc"></i><img src="${d.big}" alt="${d.n}"></article>`).join('')}</div></div></section>
 
 <section class="sec tint" id="services"><div class="wrap"><h2>${t('svH3')}</h2><p class="lead2">${t('svP3')}</p>
-<div class="pl">${SV.map(s=>`<button class="pr" data-act="book" data-sv="${s.id}"><h3>${s.n[L]}</h3><p>${s.d[L]}</p><span class="go">${t('reg')}</span></button>`).join('')}</div></div></section>
+<div class="xsg"><div class="xsl">${SV.map(s=>`<button class="xsr${s.id===curSv?' on':''}" data-act="svpick" data-sv="${s.id}"><span>${s.n[L]}</span><em>${s.d[L]}</em></button>`).join('')}</div><div class="xsp" id="xsp"></div></div></div></section>
 
 <section class="sec" id="times"><div class="wrap"><h2>${t('frH')}</h2><p class="lead2">${t('frP')}</p><div class="board" id="board"></div><p class="fine">${t('sample')}</p></div></section>
 
-<section class="sec tint" id="about"><div class="wrap"><div class="about"><h2>${t('abH')}</h2><div><p>${t('ab1')}</p><p>${t('ab2')}</p><ul><li>${t('t1')}</li><li>${t('t2')}</li><li>${t('t3')}</li><li>${t('t4')}</li></ul></div></div>
-<div class="ph4">${['g1','g4','g5','g2'].map(g=>`<img src="img/${g}.jpg" alt="Geri Dantys">`).join('')}</div></div></section>
+<section class="xv"><div class="wrap"><h2 class="sh2">${t('vH')}</h2><div class="xvg">${[1,2,3].map(i=>`<div class="xr"><b>${i}</b><h3>${t('v'+i)}</h3><p>${t('v'+i+'p')}</p></div>`).join('')}</div></div></section>
 
-<div class="urg"><div class="wrap"><div><h2>${t('urH')}</h2><p>${t('urP')}</p></div><div class="acts"><button class="btn" data-act="urgent">${t('urB')}</button><a class="tl" href="tel:+37065783455">(8-657) 83455</a></div></div></div>
+<section class="sec" id="about"><div class="wrap"><div class="xag"><div class="xat"><h2>${t('abH')}</h2><p>${t('ab1')}</p><p>${t('ab2')}</p><div class="xtg">${['t1','t2','t3','t4'].map((k,i)=>`<span class="g${i}">${t(k)}</span>`).join('')}</div></div>
+<div class="xco"><img class="c1 xr" src="img/g4.jpg" alt="Geri Dantys"><img class="c2 xr" src="img/g5.jpg" alt="Geri Dantys"><img class="c3 xr" src="img/g1.jpg" alt="Geri Dantys"><div class="c4 xr"><b>8–20</b><span>${t('wkd')}</span></div></div></div></div></section>
+
+<div class="urg"><i class="xu1"></i><i class="xu2"></i><div class="wrap"><div><h2>${t('urH')}</h2><p>${t('urP')}</p></div><div class="acts"><button class="btn" data-act="urgent">${t('urB')}</button><a class="tl" href="tel:+37065783455">(8-657) 83455</a></div></div></div>
 
 <section class="sec" id="contact"><div class="wrap ct"><div><p class="adr"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Balt%C5%B3+pr.+75%2C+Kaunas">Baltų pr. 75,<br>Kaunas</a></p><p class="adr" style="margin-top:22px"><a href="tel:+37065783455">(8-657) 83455</a></p><p class="ctl">${t('ctH')}</p>
 <div class="hw">${days.map((d,i)=>`<div class="${i>4?'off':i===td?'td':''}"><span>${d}</span><b>${i>4?(lang==='lt'?'nedirbame':'closed'):'8:00–20:00'}</b></div>`).join('')}</div></div>
-<form class="cf" id="cf"><h3>${t('fH')}</h3><div class="f2"><div class="field"><label>${t('fn')}</label><input required name="a" autocomplete="given-name"></div><div class="field"><label>${t('ln')}</label><input required name="b" autocomplete="family-name"></div></div><div class="field"><label>${t('em')}</label><input required type="email" name="c" autocomplete="email"></div><div class="field"><label>${t('msg')}</label><textarea required name="d" rows="3"></textarea></div><button class="btn" type="submit">${t('send')}</button><p class="note">${t('demoN')}</p></form></div></section>`;
+<div class="xcr"><div class="xmap"><iframe title="Geri Dantys" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Balt%C5%B3+pr.+75%2C+Kaunas&z=15&output=embed"></iframe><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Balt%C5%B3+pr.+75%2C+Kaunas">${t('mapO')}</a></div><form class="cf" id="cf"><h3>${t('fH')}</h3><div class="f2"><div class="field"><label>${t('fn')}</label><input required name="a" autocomplete="given-name"></div><div class="field"><label>${t('ln')}</label><input required name="b" autocomplete="family-name"></div></div><div class="field"><label>${t('em')}</label><input required type="email" name="c" autocomplete="email"></div><div class="field"><label>${t('msg')}</label><textarea required name="d" rows="3"></textarea></div><button class="btn" type="submit">${t('send')}</button><p class="note">${t('demoN')}</p></form></div></div></section>`;
  $('#ft').innerHTML=`<div class="wrap"><div class="fg"><div class="fbig">Geri<br>dantys.</div><div><h4>${t('wh')}</h4><p>${t('hrs')}<br>${t('wk')}</p></div><div><h4>${t('n5')}</h4><p><a href="tel:+37065783455">(8-657) 83455</a>Baltų pr. 75, Kaunas</p><a href="#top0" style="margin-top:10px">${t('priv')}</a></div></div><div class="fb"><span>© 2026 Geri Dantys. ${t('cpr')}</span><span>${t('by')} <b>Oaklines</b></span></div></div>`;
- live();drawVisits();
+ svPanel(curSv,true);xreveal();live();drawVisits();
 }
 function live(){if(!$('#board'))return;board();{const n=now(),o=openNow(n);$('#od').className='od'+(o?' on':'');$('#ost').textContent=o?t('open')+' '+t('until')+' 20:00':t('closed')+'. '+t('opens')+' '+nextOpen()}
  DOC.forEach(d=>{const f=nextFree(d.id,30),e=$('#nf-'+d.id);if(e)e.textContent=f?dayLabel(f.date)+' '+hm(f.time):'–'});
@@ -579,6 +716,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-act]');if(
   case'book':openWz({sv:d.sv,doc:d.doc});break;
   case'urgent':openWz({urgent:1});break;
   case'close':closeAll();break;
+  case'svpick':if(matchMedia('(max-width:900px)').matches)openWz({sv:d.sv});else svPanel(d.sv);break;
   case'menu':{const o=$('#mnu').classList.toggle('on');$('#hd').classList.toggle('mo',o);if(lenis)o?lenis.stop():lenis.start();break}
   case'lang':lang=lang==='lt'?'en':'lt';try{localStorage.setItem('gd_lang',lang)}catch(x){}render();if($('#wz').classList.contains('on'))wz();break;
   case'visits':closeMenu();$('#wz').classList.remove('on');drawVisits();$('#dr').classList.add('on');$('#ov').classList.add('on');if(lenis)lenis.stop();break;
